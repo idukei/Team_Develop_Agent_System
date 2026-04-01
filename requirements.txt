@@ -1,0 +1,14 @@
+deepagents>=0.4.1
+langchain-fireworks
+langgraph>=0.4
+langgraph-checkpoint-sqlite
+langchain-openai
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-core
+sentence-transformers
+faiss-cpu
+rich
+python-dotenv
+tenacity
